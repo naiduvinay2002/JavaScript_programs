@@ -1,0 +1,35 @@
+{
+  "student": [
+    {
+      "id": "1",
+      "name": "Virat",
+      "image": "https://images.icc-cricket.com/image/upload/t_player-headshot-portrait-lg-webp/prd/assets/players/generic/colored/3993.png"
+    },
+    {
+      "id": "2",
+      "name": "Abhishek",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbY0bX5rHhFd0eS-3t5AGnkI3yotqD2Rw99IPjThEbQg&s=10"
+    },
+    {
+      "id": "3",
+      "name": "Rani",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBROHKzhLTalXG4nwR9m89mCIDsI2R6cX0RL-Gqrh99A&s=10"
+    },
+    {
+      "name": "swetha sri",
+      "image": "https://photosbulk.in/wp-content/uploads/2025/03/Indian-Beauty-DP.jpeg",
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "name": "Tony",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDileS6Bw5Z2Az_fBX0IncUDgoPd064-iegu8H7kAgJQ&s=10"
+    },
+    {
+      "name": "wanda",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7PMOCA-gV6HbuHACjS6iy_-oTYOlMkbBY_ie8f-vOeQ&s=10",
+      "id": "L57nQ8ZYB-0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
